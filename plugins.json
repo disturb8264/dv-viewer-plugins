@@ -1,1 +1,1 @@
-{"schema":1,"plugins":[{"id":"dv.novel-reader","name":"DV Novel Reader","version":"1.0.0","api":1,"description":"TXT 소설 · 압축파일 · 목차 · 검색 · 이어 읽기"}]}
+{"schema":1,"plugins":[{"id":"dv.novel-reader","name":"DV Novel Reader","version":"1.0.1","api":2,"minViewer":"0.7.7.23","description":"TXT 소설 · 압축파일 · 목차 · 검색 · 이어 읽기"}]}
